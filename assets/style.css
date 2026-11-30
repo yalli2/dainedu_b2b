@@ -6,7 +6,7 @@ a{color:var(--navy)}a:hover{color:var(--acc)}
 .serif{font-family:'Noto Serif KR',serif}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 header.top{position:sticky;top:0;z-index:20;background:rgba(247,244,238,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;flex-wrap:wrap}
+header.top .wrap{display:flex;align-items:center;justify-content:flex-end;gap:16px;min-height:68px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
 .brand img{height:40px;width:auto}
 .brand b{display:block;font-size:17px;font-weight:900;letter-spacing:.2em;line-height:1}
